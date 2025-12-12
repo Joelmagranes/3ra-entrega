@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: clientes_magranes
+Version: 17.0.2
+Summary: Trabajo práctico para Python
+Author: Joel
+Author-email: yoel.magranes@gmail.com
+Dynamic: author
+Dynamic: author-email
+Dynamic: summary
